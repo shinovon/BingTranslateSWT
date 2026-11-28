@@ -144,9 +144,9 @@ public class Translate extends MIDlet {
 	
 	// settings
 	public static String engine = "google";
-	public static String instance = "https://str.wunderwungiel.pl";
+	public static String instance = "http://str.wunderwungiel.pl";
 	public static String proxyUrl = "http://nnproject.cc/hproxy.php?";
-	public static boolean useProxy = true;
+	public static boolean useProxy = false;
 	public static boolean blackberryWifi;
 	
 	public static boolean blackberry;
@@ -182,6 +182,9 @@ public class Translate extends MIDlet {
 			lastFrom = new String[] { a[1], null };
 			lastTo = new String[] { a[2], null };
 			instance = a[3];
+			if ("https://simplytranslate.org".equals(instance)) {
+				instance = "http://str.wunderwungiel.pl";
+			}
 			proxyUrl = a[4];
 			useProxy = a.length < 6 || "true".equals(a[5]);
 			blackberryWifi = a.length >= 7 && "true".equals(a[6]);
