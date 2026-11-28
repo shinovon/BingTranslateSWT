@@ -144,7 +144,7 @@ public class Translate extends MIDlet {
 	
 	// settings
 	public static String engine = "google";
-	public static String instance = "https://simplytranslate.org";
+	public static String instance = "https://str.wunderwungiel.pl";
 	public static String proxyUrl = "http://nnproject.cc/hproxy.php?";
 	public static boolean useProxy = true;
 	public static boolean blackberryWifi;
